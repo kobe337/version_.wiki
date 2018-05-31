@@ -1,6 +1,8 @@
 python2.7
 编码
+
 #-*- coding: xxx -*-
+
 #-*- coding:UTF-8 -*-# -*- coding:iso-8859-15 -*-
 a=u"€"
 print ord(a)
