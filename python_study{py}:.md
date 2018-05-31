@@ -23,11 +23,11 @@ bbb
 'aaa'+'bbb'
 结果：'aaabbb'
 
->>> 'aa''bb'
-'aabb'
+'aa''bb'
+结果'aabb'
 
->>> num ='abcde'
->>> num[2]
-'c'
->>> num[-1]
-'e'
+num ='abcde'
+num[2]
+结果'c'
+num[-1]
+结果'e'
